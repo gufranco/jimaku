@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.1](https://github.com/gufranco/jimaku/compare/v1.4.0...v1.4.1) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([4783537](https://github.com/gufranco/jimaku/commit/4783537db249de9e66be1235ff4a7d5ce6096f88))
+
 # [1.4.0](https://github.com/gufranco/jimaku/compare/v1.3.1...v1.4.0) (2026-11-11)
 
 
